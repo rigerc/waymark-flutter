@@ -1,0 +1,23 @@
+{
+  "streak": {
+    "today": "2026-01-15",
+    "entryDates": ["2026-01-15", "2026-01-14", "2026-01-13", "2026-01-11"],
+    "expected": 3
+  },
+  "goal": {
+    "frequencyPerWeek": 3,
+    "completionDates": ["2026-01-12", "2026-01-14"],
+    "expectedCompletionsThisWeek": 2
+  },
+  "moodDistribution": {
+    "scores": [1, 3, 4, 4, 5],
+    "expectedAverage": 3.4,
+    "expectedBest": 5
+  },
+  "duplicateDayImport": {
+    "dateKey": "2026-01-15",
+    "existingContent": "Morning note",
+    "importedContent": "Evening note",
+    "expectedEntryCount": 1
+  }
+}

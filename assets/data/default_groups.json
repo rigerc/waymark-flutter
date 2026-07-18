@@ -1,0 +1,673 @@
+[
+  {
+    "id": "grp-emotions",
+    "name": "Emotions",
+    "color": "#ec4899",
+    "icon": "Heart",
+    "type": "category",
+    "min": null,
+    "max": null,
+    "labels": null,
+    "options": [
+      {
+        "name": "happy",
+        "icon": "Smile"
+      },
+      {
+        "name": "excited",
+        "icon": "Sparkles"
+      },
+      {
+        "name": "grateful",
+        "icon": "Heart"
+      },
+      {
+        "name": "content",
+        "icon": "Smile"
+      },
+      {
+        "name": "calm",
+        "icon": "Leaf"
+      },
+      {
+        "name": "hopeful",
+        "icon": "Sun"
+      },
+      {
+        "name": "proud",
+        "icon": "Trophy"
+      },
+      {
+        "name": "loved",
+        "icon": "Heart"
+      },
+      {
+        "name": "unsure",
+        "icon": "Meh"
+      },
+      {
+        "name": "bored",
+        "icon": "Meh"
+      },
+      {
+        "name": "lonely",
+        "icon": "CloudRain"
+      },
+      {
+        "name": "anxious",
+        "icon": "Wind"
+      },
+      {
+        "name": "irritated",
+        "icon": "ZapOff"
+      },
+      {
+        "name": "angry",
+        "icon": "Flame"
+      },
+      {
+        "name": "stressed",
+        "icon": "ZapOff"
+      },
+      {
+        "name": "sad",
+        "icon": "Frown"
+      }
+    ]
+  },
+  {
+    "id": "grp-sleep",
+    "name": "Sleep",
+    "color": "#6366f1",
+    "icon": "Moon",
+    "type": "category",
+    "min": null,
+    "max": null,
+    "labels": null,
+    "options": [
+      {
+        "name": "Slept well",
+        "icon": "Moon"
+      },
+      {
+        "name": "Poor sleep",
+        "icon": "CloudRain"
+      },
+      {
+        "name": "Nap",
+        "icon": "Cloud"
+      },
+      {
+        "name": "Overslept",
+        "icon": "AlarmClock"
+      },
+      {
+        "name": "Interrupted sleep",
+        "icon": "Wind"
+      },
+      {
+        "name": "Early wake-up",
+        "icon": "Sunrise"
+      }
+    ]
+  },
+  {
+    "id": "grp-physical-activity",
+    "name": "Physical Activity",
+    "color": "#84cc16",
+    "icon": "Dumbbell",
+    "type": "category",
+    "min": null,
+    "max": null,
+    "labels": null,
+    "options": [
+      {
+        "name": "Walking",
+        "icon": "Footprints"
+      },
+      {
+        "name": "Running",
+        "icon": "PersonStanding"
+      },
+      {
+        "name": "Cycling",
+        "icon": "Bike"
+      },
+      {
+        "name": "Gym",
+        "icon": "Dumbbell"
+      },
+      {
+        "name": "Team sport",
+        "icon": "Trophy"
+      },
+      {
+        "name": "Yoga",
+        "icon": "Leaf"
+      },
+      {
+        "name": "Stretching",
+        "icon": "MoveHorizontal"
+      },
+      {
+        "name": "Outdoor activity",
+        "icon": "TreePine"
+      },
+      {
+        "name": "Physical labor",
+        "icon": "Hammer"
+      }
+    ]
+  },
+  {
+    "id": "grp-social",
+    "name": "Social",
+    "color": "#3b82f6",
+    "icon": "Users",
+    "type": "category",
+    "min": null,
+    "max": null,
+    "labels": null,
+    "options": [
+      {
+        "name": "Time with partner",
+        "icon": "Heart"
+      },
+      {
+        "name": "Family time",
+        "icon": "Home"
+      },
+      {
+        "name": "Friends",
+        "icon": "Users"
+      },
+      {
+        "name": "Group activity",
+        "icon": "UserPlus"
+      },
+      {
+        "name": "Meaningful conversation",
+        "icon": "MessageCircle"
+      },
+      {
+        "name": "Casual socializing",
+        "icon": "Coffee"
+      },
+      {
+        "name": "Networking",
+        "icon": "Network"
+      },
+      {
+        "name": "Social conflict",
+        "icon": "Zap"
+      },
+      {
+        "name": "Social rejection",
+        "icon": "UserMinus"
+      }
+    ]
+  },
+  {
+    "id": "grp-romance",
+    "name": "Romance",
+    "color": "#f43f5e",
+    "icon": "Heart",
+    "type": "category",
+    "min": null,
+    "max": null,
+    "labels": null,
+    "options": [
+      {
+        "name": "Quality time with partner",
+        "icon": "Heart"
+      },
+      {
+        "name": "Date night",
+        "icon": "Sparkles"
+      },
+      {
+        "name": "Physical affection",
+        "icon": "Handshake"
+      },
+      {
+        "name": "Meaningful conversation",
+        "icon": "MessageCircle"
+      },
+      {
+        "name": "Conflict/argument",
+        "icon": "Zap"
+      },
+      {
+        "name": "Feeling connected",
+        "icon": "Link"
+      },
+      {
+        "name": "Feeling distant",
+        "icon": "Cloud"
+      },
+      {
+        "name": "Long-distance moment",
+        "icon": "Phone"
+      },
+      {
+        "name": "Acts of service",
+        "icon": "Gift"
+      }
+    ]
+  },
+  {
+    "id": "grp-work-study",
+    "name": "Work & Study",
+    "color": "#f59e0b",
+    "icon": "Briefcase",
+    "type": "category",
+    "min": null,
+    "max": null,
+    "labels": null,
+    "options": [
+      {
+        "name": "Deep work",
+        "icon": "Target"
+      },
+      {
+        "name": "Meetings",
+        "icon": "Users"
+      },
+      {
+        "name": "Administrative tasks",
+        "icon": "ClipboardList"
+      },
+      {
+        "name": "Learning",
+        "icon": "GraduationCap"
+      },
+      {
+        "name": "Exam/study session",
+        "icon": "BookOpen"
+      },
+      {
+        "name": "Deadline pressure",
+        "icon": "Clock"
+      },
+      {
+        "name": "Overtime",
+        "icon": "Timer"
+      },
+      {
+        "name": "Job searching",
+        "icon": "Briefcase"
+      }
+    ]
+  },
+  {
+    "id": "grp-food-drink",
+    "name": "Food & Drink",
+    "color": "#f97316",
+    "icon": "Utensils",
+    "type": "category",
+    "min": null,
+    "max": null,
+    "labels": null,
+    "options": [
+      {
+        "name": "Home-cooked meal",
+        "icon": "Utensils"
+      },
+      {
+        "name": "Restaurant",
+        "icon": "UtensilsCrossed"
+      },
+      {
+        "name": "Healthy meal",
+        "icon": "Apple"
+      },
+      {
+        "name": "Fast food",
+        "icon": "Pizza"
+      },
+      {
+        "name": "Alcohol",
+        "icon": "Wine"
+      },
+      {
+        "name": "Excess caffeine",
+        "icon": "Coffee"
+      },
+      {
+        "name": "Skipped meal",
+        "icon": "Clock"
+      },
+      {
+        "name": "Hydrated well",
+        "icon": "Droplets"
+      }
+    ]
+  },
+  {
+    "id": "grp-self-care",
+    "name": "Self-Care",
+    "color": "#10b981",
+    "icon": "Leaf",
+    "type": "category",
+    "min": null,
+    "max": null,
+    "labels": null,
+    "options": [
+      {
+        "name": "Meditation",
+        "icon": "Brain"
+      },
+      {
+        "name": "Journaling",
+        "icon": "Notebook"
+      },
+      {
+        "name": "Therapy",
+        "icon": "MessageCircle"
+      },
+      {
+        "name": "Personal grooming",
+        "icon": "Sparkles"
+      },
+      {
+        "name": "Bath/shower",
+        "icon": "Droplets"
+      },
+      {
+        "name": "Mindfulness",
+        "icon": "Leaf"
+      },
+      {
+        "name": "Medical appointment",
+        "icon": "Stethoscope"
+      },
+      {
+        "name": "Medication taken",
+        "icon": "Pill"
+      }
+    ]
+  },
+  {
+    "id": "grp-emotional-regulation",
+    "name": "Emotional Regulation",
+    "color": "#ec4899",
+    "icon": "Brain",
+    "type": "category",
+    "min": null,
+    "max": null,
+    "labels": null,
+    "options": [
+      {
+        "name": "Breathing exercise",
+        "icon": "Wind"
+      },
+      {
+        "name": "Grounding",
+        "icon": "Leaf"
+      },
+      {
+        "name": "Emotional journaling",
+        "icon": "Notebook"
+      },
+      {
+        "name": "Cried/released emotions",
+        "icon": "Droplets"
+      },
+      {
+        "name": "Set a boundary",
+        "icon": "Shield"
+      },
+      {
+        "name": "Asked for help",
+        "icon": "HelpCircle"
+      },
+      {
+        "name": "Took a break",
+        "icon": "PauseCircle"
+      },
+      {
+        "name": "Suppressed emotions",
+        "icon": "Lock"
+      },
+      {
+        "name": "Emotional outburst",
+        "icon": "Flame"
+      }
+    ]
+  },
+  {
+    "id": "grp-leisure-entertainment",
+    "name": "Leisure & Entertainment",
+    "color": "#06b6d4",
+    "icon": "Tv",
+    "type": "category",
+    "min": null,
+    "max": null,
+    "labels": null,
+    "options": [
+      {
+        "name": "Watching TV",
+        "icon": "Tv"
+      },
+      {
+        "name": "Movie",
+        "icon": "Film"
+      },
+      {
+        "name": "Gaming",
+        "icon": "Gamepad2"
+      },
+      {
+        "name": "Reading",
+        "icon": "BookOpen"
+      },
+      {
+        "name": "Music",
+        "icon": "Music"
+      },
+      {
+        "name": "Browsing internet",
+        "icon": "Globe"
+      },
+      {
+        "name": "Social media",
+        "icon": "Phone"
+      },
+      {
+        "name": "Podcast",
+        "icon": "Headphones"
+      },
+      {
+        "name": "Relaxing",
+        "icon": "Sofa"
+      }
+    ]
+  },
+  {
+    "id": "grp-creativity-hobbies",
+    "name": "Creativity & Hobbies",
+    "color": "#8b5cf6",
+    "icon": "Palette",
+    "type": "category",
+    "min": null,
+    "max": null,
+    "labels": null,
+    "options": [
+      {
+        "name": "Writing",
+        "icon": "Pencil"
+      },
+      {
+        "name": "Drawing",
+        "icon": "Brush"
+      },
+      {
+        "name": "Photography",
+        "icon": "Camera"
+      },
+      {
+        "name": "Crafting",
+        "icon": "Scissors"
+      },
+      {
+        "name": "Cooking",
+        "icon": "Utensils"
+      },
+      {
+        "name": "Music practice",
+        "icon": "Music"
+      },
+      {
+        "name": "Building projects",
+        "icon": "Hammer"
+      },
+      {
+        "name": "Collecting",
+        "icon": "Package"
+      },
+      {
+        "name": "Gardening",
+        "icon": "Flower2"
+      }
+    ]
+  },
+  {
+    "id": "grp-nature-environment",
+    "name": "Nature & Environment",
+    "color": "#22c55e",
+    "icon": "TreePine",
+    "type": "category",
+    "min": null,
+    "max": null,
+    "labels": null,
+    "options": [
+      {
+        "name": "Time outdoors",
+        "icon": "Sun"
+      },
+      {
+        "name": "Park visit",
+        "icon": "TreePine"
+      },
+      {
+        "name": "Beach",
+        "icon": "Waves"
+      },
+      {
+        "name": "Hiking",
+        "icon": "Mountain"
+      },
+      {
+        "name": "Good weather",
+        "icon": "CloudSun"
+      },
+      {
+        "name": "Bad weather",
+        "icon": "CloudRain"
+      },
+      {
+        "name": "Sunlight exposure",
+        "icon": "Sunrise"
+      },
+      {
+        "name": "Travel",
+        "icon": "Plane"
+      }
+    ]
+  },
+  {
+    "id": "grp-responsibilities-life-admin",
+    "name": "Responsibilities & Life Admin",
+    "color": "#78716c",
+    "icon": "Home",
+    "type": "category",
+    "min": null,
+    "max": null,
+    "labels": null,
+    "options": [
+      {
+        "name": "Housework",
+        "icon": "Home"
+      },
+      {
+        "name": "Cleaning",
+        "icon": "Sparkles"
+      },
+      {
+        "name": "Shopping",
+        "icon": "ShoppingBag"
+      },
+      {
+        "name": "Errands",
+        "icon": "MapPin"
+      },
+      {
+        "name": "Financial tasks",
+        "icon": "DollarSign"
+      },
+      {
+        "name": "Childcare",
+        "icon": "Baby"
+      },
+      {
+        "name": "Maintenance",
+        "icon": "Wrench"
+      },
+      {
+        "name": "Bureaucracy",
+        "icon": "FileText"
+      }
+    ]
+  },
+  {
+    "id": "grp-sleep-quality",
+    "name": "Sleep Quality",
+    "color": "#6366f1",
+    "icon": "Moon",
+    "type": "slider",
+    "min": 1,
+    "max": 5,
+    "labels": [
+      "Terrible",
+      "Poor",
+      "Okay",
+      "Good",
+      "Great"
+    ],
+    "options": []
+  },
+  {
+    "id": "grp-positivity",
+    "name": "Positivity",
+    "color": "#eab308",
+    "icon": "Sparkles",
+    "type": "slider",
+    "min": 1,
+    "max": 5,
+    "labels": [
+      "Very low",
+      "Low",
+      "Neutral",
+      "High",
+      "Very high"
+    ],
+    "options": []
+  },
+  {
+    "id": "grp-overwhelm",
+    "name": "Overwhelm",
+    "color": "#ef4444",
+    "icon": "Zap",
+    "type": "slider",
+    "min": 1,
+    "max": 5,
+    "labels": [
+      "Minimal",
+      "Mild",
+      "Moderate",
+      "High",
+      "Overwhelming"
+    ],
+    "options": []
+  }
+]
